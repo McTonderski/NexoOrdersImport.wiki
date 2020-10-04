@@ -1,0 +1,1 @@
+This project shows the possibility to connect Next SDK with MS Database and others. Creating customer requests in Insert programms.
